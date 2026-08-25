@@ -1,0 +1,14 @@
+interface:
+  display_name: Agent Benchmark Atlas
+  short_description: 选择、审计并复现前沿 Agent Benchmark
+  default_prompt: Use $choose-agent-benchmarks to select and audit benchmarks for
+    my agent research idea.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

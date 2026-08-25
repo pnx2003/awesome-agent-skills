@@ -1,0 +1,14 @@
+interface:
+  display_name: Rollout Sampling Lab
+  short_description: Design and audit LLM/agent rollout sampling
+  default_prompt: Use $optimize-rollout-sampling to design and evaluate a rollout
+    sampling strategy for this LLM or agent experiment.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

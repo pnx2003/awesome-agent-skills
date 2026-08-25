@@ -1,0 +1,14 @@
+interface:
+  display_name: Multi-Agent Systems Research
+  short_description: Research, compare, design, and reproduce multi-agent systems
+  default_prompt: Use $research-multi-agent-systems to map this multi-agent topic,
+    identify canonical work and code, and propose a rigorous experiment.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

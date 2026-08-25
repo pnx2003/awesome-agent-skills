@@ -1,0 +1,14 @@
+interface:
+  display_name: Agent RSI Research
+  short_description: Research and evaluate self-improving agents
+  default_prompt: Use $agent-rsi-research to map Agent RSI papers, inspect implementations,
+    and design a rigorous experiment.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

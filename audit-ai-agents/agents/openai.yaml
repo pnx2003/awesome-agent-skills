@@ -1,0 +1,14 @@
+interface:
+  display_name: Audit AI Agents
+  short_description: Research and design evidence-based AI agent audits
+  default_prompt: Use $audit-ai-agents to map the evidence and design a rigorous audit
+    for an AI agent system.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
